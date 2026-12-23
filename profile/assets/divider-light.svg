@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="1200" height="18">
+  <defs>
+    <linearGradient id="div_light_fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F7DFF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="rgba(15,23,42,0.12)" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#4F7DFF" stop-opacity="0.75"/>
+      <stop offset="80%" stop-color="rgba(15,23,42,0.12)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#4F7DFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="9" x2="1200" y2="9" stroke="url(#div_light_fade)" stroke-width="1.2"/>
+  <rect x="578.0" y="7.5" width="44" height="3" rx="1.5" fill="#4F7DFF"/>
+</svg>
